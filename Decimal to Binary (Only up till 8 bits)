@@ -1,0 +1,15 @@
+array = []
+a = ' '
+num = int(input("Enter numbers: "))
+while num > 255 or num < 0:
+  num = int(input("Enter again: "))
+for i in range (0, 8):
+  x = num - 2**(7-i)
+  if x < 0:
+      array.append(0)
+  else:
+      num = x
+      array.append(1)
+for j in range(0, len(array)):
+  a = a + str(array[j])
+print(a)
