@@ -1,0 +1,19 @@
+i=0
+decimal=0
+binary = str(input("Enter binary number: "))
+while len(binary)!=8:
+    binary = str(input("Enter binary number again: "))
+while i<8:
+    if binary[i]=="1":
+        decimal=decimal+2**(7-i)
+        i=i+1
+    else:
+        if binary[i]=="0":
+            i=i+1
+        else:
+            i=0
+            decimal=0
+            binary = str(input("Enter binary number again: "))
+            while len(binary)!=8:
+                binary = str(input("Enter binary number agajin: "))
+print(decimal)
